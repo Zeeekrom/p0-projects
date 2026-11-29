@@ -12,19 +12,19 @@
 
 这些项目都没有机构委托。P3 我自己在用，P6 有真实的读者，P7 是已上线的网站，P8 用的是真实的开放数据；P1、P5、P9 用模拟数据。
 
-**编号**：项目从 P1 到 P9，P0 是这一页。P2 和 P4 没有公开，所以编号是跳着的。我的技术研究用 T 编号，放在 [t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)（T0）。
-
 ## 项目一览
 
-| 编号 | 项目 | 对应的需求 | 体现的能力 | 数据和阶段 | 查看 |
+| 项目 | 对应的需求 | 体现的能力 | 技术栈（Skills） | 数据和阶段 | 查看 |
 |---|---|---|---|---|---|
-| **P1** | Rivulet LocalOps（议会服务请求） | 塔州有 29 个议会，多数规模不大。AI 能给服务请求分类，但议会还得说明是哪条规则允许了这个决定、由谁负责。 | 把书面政策变成检查、人工批准和审计记录；在限定范围内把模型部署到云上 | 合成的请求；实时演示仅限受邀；没有在议会里验证过 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/zh/) |
-| **P3** | LifeOps Atlas（个人运营系统） | 在新城市找工作、建立人脉时，联系人、跟进和机会散落在日历、表格和聊天窗口里。 | 全栈系统设计；把多个来源核对成一份记录；AI 能读、能起草，不能改 | 一套安装，我自己在用；公开的演示是合成数据 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/zh/) |
-| **P5** | AgriSentry（农场监测） | 小农场的霜冻和病害风险记录散在纸上、表格里和人的脑子里。我抽样的 45 条塔州 IT 招聘广告（2026 年 9 到 11 月）里，9 条点名要 Power Platform 的产品。 | 业务分析；可配置的规则引擎（Azure Functions）；Power BI；把 AI 限定在讲解 | 模拟的读数；实时演示仅限受邀；Power Platform 那一层已设计、还没上线 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) · [讲解动画](https://zeeekrom.github.io/agrisentry/walkthrough/) |
-| **P6** | Tasmania Student Notes（塔州学生笔记） | 本地学生用多种语言阅读，而学习、工作和生活的消息分散，又以英文为主。一个小的学生团队没有人手全部查证和翻译。 | 运营一份刊物；把 AI 智能体分成不同岗位，由人类编辑把关；七种语言 | 有真实的读者；网站是预览版；AI 编辑部还在试跑 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) |
-| **P7** | Evan.H Portfolio（个人网站） | 作品集有两类读者：只有三十秒的，和想仔细看的。写成两份，内容很快就对不上。 | 前端工程；内容只维护一份；AI 向导只从这份内容里作答 | 已上线，公开 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
-| **P8** | Parallax（塔州地址数据对账） | 在塔州，地址由议会分配、由州政府发布，双方各自公开一份，却没有人公布过两份差多少。 | 数据工程、数据质量和空间匹配；公布别人可以质疑的结果 | Launceston 的真实开放数据，只公布汇总 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) · [报告](https://github.com/Zeeekrom/parallax-showcase/blob/main/docs/report/RECONCILIATION_REPORT.zh-CN.md) |
-| **P9** | Payment Reconciliation Engine（支付对账） | 通过多家渠道收款的企业，要凭自己控制不了、可能互相矛盾的报告，定下每一笔付款的状态。 | 对账和状态设计；只读的 AI 助手；独立测试 | 模拟的渠道；实时演示仅限受邀；没有真实付款 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/zh/) |
+| **P1** · Rivulet LocalOps（议会服务请求） | 塔州有 29 个议会，多数规模不大。AI 能给服务请求分类，但议会还得说明是哪条规则允许了这个决定、由谁负责。 | 把书面政策变成检查、人工批准和审计记录；在限定范围内把模型部署到云上 | Python · FastAPI · React.js · TypeScript · Microsoft Azure · Amazon Web Services (AWS) · Infrastructure as Code (IaC) · CI/CD · Microsoft Power BI · Large Language Models (LLM) · Responsible AI | 合成的请求；实时演示仅限受邀；没有在议会里验证过 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/zh/) |
+| **P2** · Crosswalk | 未公开 | — | — | — | — |
+| **P3** · LifeOps Atlas（个人运营系统） | 在新城市找工作、建立人脉时，联系人、跟进和机会散落在日历、表格和聊天窗口里。 | 全栈系统设计；把多个来源核对成一份记录；AI 能读、能起草，不能改 | TypeScript · Node.js · PostgreSQL · Docker · REST APIs · ETL · Data Integration · Large Language Models (LLM) · Retrieval-Augmented Generation (RAG) | 一套安装，我自己在用；公开的演示是合成数据 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/zh/) |
+| **P4** · Outfitter | 未完待续 | — | — | — | — |
+| **P5** · AgriSentry（农场监测） | 小农场的霜冻和病害风险记录散在纸上、表格里和人的脑子里。我抽样的 45 条塔州 IT 招聘广告（2026 年 9 到 11 月）里，9 条点名要 Power Platform 的产品。 | 业务分析；可配置的规则引擎；Power BI 看板；把 AI 限定在讲解 | C# · .NET · Microsoft Power BI · DAX · Data Modeling · Microsoft Azure · Infrastructure as Code (IaC) · CI/CD · Business Analysis · Microsoft Power Platform（只做了设计） | 模拟的读数；实时演示仅限受邀；Power Platform 那一层已设计、还没上线 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) · [讲解动画](https://zeeekrom.github.io/agrisentry/walkthrough/) |
+| **P6** · Tasmania Student Notes（塔州学生笔记） | 本地学生用多种语言阅读，而学习、工作和生活的消息分散，又以英文为主。一个小的学生团队没有人手全部查证和翻译。 | 运营一份刊物；把 AI 智能体分成不同岗位，由人类编辑把关；七种语言 | JavaScript · Node.js · Docker · Microsoft Azure · AI Agents · Workflow Automation | 有真实的读者；网站是预览版；AI 编辑部还在试跑 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) |
+| **P7** · Evan.H Portfolio（个人网站） | 作品集有两类读者：只有三十秒的，和想仔细看的。写成两份，内容很快就对不上。 | 前端工程；内容只维护一份；AI 向导只从这份内容里作答 | Next.js · React.js · TypeScript · Front-End Development · Azure Functions · CI/CD · Retrieval-Augmented Generation (RAG) | 已上线，公开 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
+| **P8** · Parallax（塔州地址数据对账） | 在塔州，地址由议会分配、由州政府发布，双方各自公开一份，却没有人公布过两份差多少。 | 数据工程、数据质量和空间匹配；公布别人可以质疑的结果 | Python · SQL · Data Quality · Data Reconciliation · Geographic Information Systems (GIS) · ETL · Data Integration · Open Data · Test Automation | Launceston 的真实开放数据，只公布汇总 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) · [报告](https://github.com/Zeeekrom/parallax-showcase/blob/main/docs/report/RECONCILIATION_REPORT.zh-CN.md) |
+| **P9** · Payment Reconciliation Engine（支付对账） | 通过多家渠道收款的企业，要凭自己控制不了、可能互相矛盾的报告，定下每一笔付款的状态。 | 对账和状态设计；只读的 AI 助手；独立测试 | Python · FastAPI · AI Agents · Large Language Models (LLM) · Retrieval-Augmented Generation (RAG) · Microsoft Azure · Infrastructure as Code (IaC) · CI/CD · Test Automation | 模拟的渠道；实时演示仅限受邀；没有真实付款 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/zh/) |
 
 每个项目自己的页面写明现在能做什么、什么还没做。
 
@@ -35,13 +35,15 @@
 - **可以核对。** 回放是真实运行的录制，并且照实标明。
 - **写明边界。** 模拟数据就写模拟，没做完的就列为没做完。
 
-## 用到的技术研究
+## 用到的技术研究（[T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)）
 
-| 研究 | 项目 | 做了什么 |
-|---|---|---|
-| **T3** · AI 独立测试 | **P9** | 查出人工审核环节的 2 个缺陷，两处修复都已并进主代码 |
-| **T4** · AI Video Lab | **P1、P3、P5、P6、P9** | 给 P1、P3、P5、P9 做了影片，给 P6 做了三期每周简报 |
-| **T5** · AgentOps & DevOps Engineering Lab | **P9** | AI 智能体在单独的副本里做了三件活，都审过；一件已并进主代码，另外两件等人决定 |
+| 研究 | 项目 | 做了什么 | 仓库 |
+|---|---|---|---|
+| **T3** · AI 独立测试 | **P9** | 查出人工审核环节的 2 个缺陷，两处修复都已并进主代码 | 未公开 |
+| **T4** · AI Video Lab | **P1、P3、P5、P6、P9** | 给 P1、P3、P5、P9 做了影片，给 P6 做了三期每周简报 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T5** · AgentOps & DevOps Engineering Lab | **P9** | AI 智能体在单独的副本里做了三件活，都审过；一件已并进主代码，另外两件等人决定 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+
+更多 T 系列仓库：[T0 · t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)
 
 ## 联系、状态和条款
 
