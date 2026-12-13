@@ -39,16 +39,16 @@
 
 | 研究 | 项目 | 做了什么 | 仓库 |
 |---|---|---|---|
-| **T3** · AI 独立测试 | **P9** | 查出人工审核环节的 2 个缺陷，两处修复都已并进主代码 | 未公开 |
+| **T3** · AI 独立测试 | **P9** | 查出人工审核环节的 2 个缺陷，两处修复都已并进主代码 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** · AI Video Lab | **P1、P3、P5、P6、P9** | 给 P1、P3、P5、P9 做了影片，给 P6 做了三期每周简报 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** · AgentOps & DevOps Engineering Lab | **P9** | AI 智能体在单独的副本里做了三件活，都审过；一件已并进主代码，另外两件等人决定 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 
-更多 T 系列仓库：[T0 · t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)
+更多 T 系列仓库：[T0 · t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)；C 系列仓库：[C0 · c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)
 
 ## 联系、状态和条款
 
 有问题，或者想约个通话现场看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。源代码大多是私有的，可以约代码讲解。
 
-还在开发，最后更新于 2026 年 11 月 29 日。这些是个人的独立项目，不是官方服务，也没有得到任何议会、政府、大学或厂商的认可。每个项目的仓库各有自己的许可和条款。
+还在开发，最后更新于 2026 年 12 月 13 日。这些是个人的独立项目，不是官方服务，也没有得到任何议会、政府、大学或厂商的认可。每个项目的仓库各有自己的许可和条款。
 
 © 2026 P0 Projects，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，本仓库的内容不得复制、转载或改编，不得抓取、批量下载，也不得用来训练或评测 AI 模型。欢迎分享链接。条款由 AI 协助起草，未经律师审阅。

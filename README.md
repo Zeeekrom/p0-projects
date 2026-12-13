@@ -39,16 +39,16 @@ Each project's own page sets out what works today and what is not built.
 
 | Study | Project | What was done | Repository |
 |---|---|---|---|
-| **T3** · Independent AI testing | **P9** | Found two defects in the human-review step; both fixes are in the main code | Not public |
+| **T3** · Independent AI testing | **P9** | Found two defects in the human-review step; both fixes are in the main code | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
 | **T4** · AI Video Lab | **P1, P3, P5, P6, P9** | Films for P1, P3, P5 and P9, and three issues of P6's weekly news brief | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** · AgentOps & DevOps Engineering Lab | **P9** | Agents did three reviewed jobs on a separate copy; one is in the main code, two are waiting for a person's decision | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
 
-More T-series repositories: [T0 · t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab)
+More T-series repositories: [T0 · t0-tech-lab](https://github.com/Zeeekrom/t0-tech-lab); C-series repositories: [C0 · c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code)
 
 ## Contact, status and terms
 
 Questions, or a live tour on a call: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). Most source code is private; a code walkthrough is available on request.
 
-In active development; last updated 29 November 2026. These are independent personal projects, not official services, and not endorsed by any council, government, university or vendor. Each project's repository has its own licence and terms.
+In active development; last updated 13 December 2026. These are independent personal projects, not official services, and not endorsed by any council, government, university or vendor. Each project's repository has its own licence and terms.
 
 © 2026 P0 Projects. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
