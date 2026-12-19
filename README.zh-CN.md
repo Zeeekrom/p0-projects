@@ -17,15 +17,13 @@
 | 项目 | 对应的需求 | 体现的能力 | 技术栈（Skills） | 数据和阶段 | 查看 |
 |---|---|---|---|---|---|
 | **P1** · Rivulet LocalOps（议会服务请求） | 塔州有 29 个议会，多数规模不大。AI 能给服务请求分类，但议会还得说明是哪条规则允许了这个决定、由谁负责。 | 把书面政策变成检查、人工批准和审计记录；在限定范围内把模型部署到云上 | Python · FastAPI · React.js · TypeScript · Microsoft Azure · Amazon Web Services (AWS) · Infrastructure as Code (IaC) · CI/CD · Microsoft Power BI · Large Language Models (LLM) · Responsible AI | 合成的请求；实时演示仅限受邀；没有在议会里验证过 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/zh/) |
-| **P2** · Crosswalk | 未公开 | — | — | — | — |
 | **P3** · LifeOps Atlas（个人运营系统） | 在新城市找工作、建立人脉时，联系人、跟进和机会散落在日历、表格和聊天窗口里。 | 全栈系统设计；把多个来源核对成一份记录；AI 能读、能起草，不能改 | TypeScript · Node.js · PostgreSQL · Docker · REST APIs · ETL · Data Integration · Large Language Models (LLM) · Retrieval-Augmented Generation (RAG) | 一套安装，我自己在用；公开的演示是合成数据 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/zh/) |
-| **P4** · Outfitter | 未完待续 | — | — | — | — |
 | **P5** · AgriSentry（农场监测） | 小农场的霜冻和病害风险记录散在纸上、表格里和人的脑子里。我抽样的 45 条塔州 IT 招聘广告（2026 年 9 到 11 月）里，9 条点名要 Power Platform 的产品。 | 业务分析；可配置的规则引擎；Power BI 看板；把 AI 限定在讲解 | C# · .NET · Microsoft Power BI · DAX · Data Modeling · Microsoft Azure · Infrastructure as Code (IaC) · CI/CD · Business Analysis · Microsoft Power Platform（只做了设计） | 模拟的读数；实时演示仅限受邀；Power Platform 那一层已设计、还没上线 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) · [讲解动画](https://zeeekrom.github.io/agrisentry/walkthrough/) |
 | **P6** · Tasmania Student Notes（塔州学生笔记） | 本地学生用多种语言阅读，而学习、工作和生活的消息分散，又以英文为主。一个小的学生团队没有人手全部查证和翻译。 | 运营一份刊物；把 AI 智能体分成不同岗位，由人类编辑把关；七种语言 | JavaScript · Node.js · Docker · Microsoft Azure · AI Agents · Workflow Automation | 有真实的读者；网站是预览版；AI 编辑部还在试跑 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) |
 | **P7** · Evan.H Portfolio（个人网站） | 作品集有两类读者：只有三十秒的，和想仔细看的。写成两份，内容很快就对不上。 | 前端工程；内容只维护一份；AI 向导只从这份内容里作答 | Next.js · React.js · TypeScript · Front-End Development · Azure Functions · CI/CD · Retrieval-Augmented Generation (RAG) | 已上线，公开 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
 | **P8** · Parallax（塔州地址数据对账） | 在塔州，地址由议会分配、由州政府发布，双方各自公开一份，却没有人公布过两份差多少。 | 数据工程、数据质量和空间匹配；公布别人可以质疑的结果 | Python · SQL · Data Quality · Data Reconciliation · Geographic Information Systems (GIS) · ETL · Data Integration · Open Data · Test Automation | Launceston 的真实开放数据，只公布汇总 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) · [报告](https://github.com/Zeeekrom/parallax-showcase/blob/main/docs/report/RECONCILIATION_REPORT.zh-CN.md) |
 | **P9** · Payment Reconciliation Engine（支付对账） | 通过多家渠道收款的企业，要凭自己控制不了、可能互相矛盾的报告，定下每一笔付款的状态。 | 对账和状态设计；只读的 AI 助手；独立测试 | Python · FastAPI · AI Agents · Large Language Models (LLM) · Retrieval-Augmented Generation (RAG) · Microsoft Azure · Infrastructure as Code (IaC) · CI/CD · Test Automation | 模拟的渠道；实时演示仅限受邀；没有真实付款 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/zh/) |
-| **P12** · 游戏灵感与研发库（Game Research Lab） | 一个人做小游戏，玩法、剧情、美术、程序都得管，同时验证 AI 工具到底能省多少事；学到的先用在子项目 **P12.1 · 《小红帽：后传》**（视觉小说）上。 | 黑盒游戏拆解；AI 风格锚定与开源工具基线评估；八层叙事策划（P12.1） | TypeScript · React · inkjs · AI Image Generation · Game Design | 个人非商业研究（2026-12-16 由原 T8/T8.1 迁入）；拆解做了一半；还没有可玩原型 | [仓库](https://github.com/Zeeekrom/game-research-lab-showcase/blob/main/README.zh-CN.md) |
+| **P12** · 游戏灵感与研发库（Game Research Lab） | 一个人做小游戏，玩法、剧情、美术、程序都得管，同时验证 AI 工具到底能省多少事；学到的先用在子项目 **P12.1 · 《小红帽：后传》**（视觉小说）上。 | 黑盒游戏拆解；AI 风格锚定与开源工具基线评估；八层叙事策划（P12.1） | TypeScript · React · inkjs · AI Image Generation · Game Design | 个人非商业研究；拆解做了一半；还没有可玩原型 | [仓库](https://github.com/Zeeekrom/game-research-lab-showcase/blob/main/README.zh-CN.md) |
 
 每个项目自己的页面写明现在能做什么、什么还没做。
 
@@ -50,6 +48,6 @@
 
 有问题，或者想约个通话现场看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。源代码大多是私有的，可以约代码讲解。
 
-还在开发，最后更新于 2026 年 12 月 16 日。这些是个人的独立项目，不是官方服务，也没有得到任何议会、政府、大学或厂商的认可。每个项目的仓库各有自己的许可和条款。
+还在开发，最后更新于 2026 年 12 月 19 日。这些是个人的独立项目，不是官方服务，也没有得到任何议会、政府、大学或厂商的认可。每个项目的仓库各有自己的许可和条款。
 
 © 2026 P0 Projects，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，本仓库的内容不得复制、转载或改编，不得抓取、批量下载，也不得用来训练或评测 AI 模型。欢迎分享链接。条款由 AI 协助起草，未经律师审阅。
